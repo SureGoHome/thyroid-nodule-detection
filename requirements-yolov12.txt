@@ -1,0 +1,3 @@
+git+https://github.com/sunsmarterjie/yolov12@2db2baea0f62e896ac85d4c412925a03136ddda7
+opencv-python
+matplotlib

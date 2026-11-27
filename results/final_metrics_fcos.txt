@@ -1,0 +1,28 @@
+Weights: runs\fcos\best.pth
+
+Validation set
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)
+                   all        500       2003      0.766      0.631      0.696      0.402
+         thyroid gland        484        484      0.947      0.921      0.981      0.598
+        thyroid nodule        498        584      0.788      0.822      0.846      0.507
+               trachea        144        144      0.771      0.778      0.819      0.428
+             esophagus         29         29      0.392      0.267      0.197     0.0752
+         blood vessels        129        182      0.715      0.797      0.797      0.467
+          neck muscles        487        577      0.748      0.834      0.826      0.484
+            lymph node          3          3          1          0      0.402      0.255
+
+Six-class mean, lymph node excluded (use for Tables 3 and 4):
+  Precision 0.727 | Recall 0.736 | mAP50 0.744 | mAP50-95 0.427
+
+Testing set
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)
+                   all        114        454       0.62      0.663      0.698      0.392
+         thyroid gland        105        105      0.911      0.874      0.941      0.586
+        thyroid nodule        113        135      0.725       0.78      0.793      0.441
+               trachea         39         39      0.745      0.676      0.763       0.32
+             esophagus          5          5          0          0     0.0713     0.0257
+         blood vessels         32         40      0.581      0.762      0.772      0.492
+          neck muscles        110        130      0.757      0.885      0.846      0.487
+
+Six-class mean, lymph node excluded (use for Tables 3 and 4):
+  Precision 0.620 | Recall 0.663 | mAP50 0.698 | mAP50-95 0.392

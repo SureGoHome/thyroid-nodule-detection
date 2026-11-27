@@ -1,0 +1,15 @@
+torch==2.5.1
+torchvision==0.20.1
+albumentations==2.0.8
+torchmetrics
+pycocotools
+timm
+scipy
+numpy
+pillow
+opencv-python
+matplotlib
+tqdm
+requests
+datasets==2.14.6
+fsspec==2023.9.2

@@ -1,0 +1,28 @@
+Weights: runs\fasterrcnn\best.pth
+
+Validation set
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)
+                   all        500       2003      0.629      0.644      0.658      0.362
+         thyroid gland        484        484      0.969      0.967      0.982      0.581
+        thyroid nodule        498        584      0.817      0.837      0.883      0.525
+               trachea        144        144      0.874      0.833      0.907      0.402
+             esophagus         29         29      0.223      0.238      0.176     0.0455
+         blood vessels        129        182      0.721      0.766      0.778      0.454
+          neck muscles        487        577      0.799      0.867      0.883      0.526
+            lymph node          3          3          0          0          0          0
+
+Six-class mean, lymph node excluded (use for Tables 3 and 4):
+  Precision 0.734 | Recall 0.751 | mAP50 0.768 | mAP50-95 0.422
+
+Testing set
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)
+                   all        114        454      0.755      0.759      0.769      0.407
+         thyroid gland        105        105       0.93      0.962      0.967      0.583
+        thyroid nodule        113        135      0.802      0.748      0.844      0.455
+               trachea         39         39      0.915      0.829      0.911      0.364
+             esophagus          5          5      0.367        0.4      0.213     0.0414
+         blood vessels         32         40      0.689      0.775      0.773      0.462
+          neck muscles        110        130      0.825      0.838      0.905      0.536
+
+Six-class mean, lymph node excluded (use for Tables 3 and 4):
+  Precision 0.755 | Recall 0.759 | mAP50 0.769 | mAP50-95 0.407
